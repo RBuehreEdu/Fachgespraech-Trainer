@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Fachgespräch-Trainer",
+  "short_name": "Fachgespräch",
+  "description": "Karteikarten für die Zwischen- und Abschlussprüfung, Elektroniker/in für Energie- und Gebäudetechnik",
+  "lang": "de",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101521",
+  "theme_color": "#101521",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
